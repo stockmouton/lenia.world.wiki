@@ -49,8 +49,8 @@ We don’t trust that any centralized authority could ensure that such technolog
 ## Goals
 *Milestone(s) in the process of implementing a strategy*
 
-### Strategy #1: Fund open research initiatives with an ulterior economic incentive allowed by blockchain technology
-- Bootstrap a ML creators community that can produce visual/audio collections which can then be sold as NFTs. (Artblocks of ML)
+### Strategy #1: Fund open research initiatives
+- Bootstrap a ML creators community that can produce visual/audio collections which can then be sold as NFTs.
 - Fund researchers in the broader cellular automata community. Discovery of new underlying rule systems, proof of mathematical properties, etc. Each of those examples could be sold as NFT to reward researchers. (Lenia metaverse)
 - Provide world-class blockchain tooling for ML creators/researchers to ease publishing and monetizing their work. 
 - Tools are always one of the limiting factors in research. We believe the blockchain gives us new tools to solve the publishing business model crisis currently happening in research while at the system making it de-facto open, transparent, and robust to censorship.
