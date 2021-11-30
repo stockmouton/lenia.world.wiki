@@ -1,4 +1,4 @@
-# Lenia DAO purpose
+# Lenia DAO soul
 *Opening up the possibilities!*
 
 ---
