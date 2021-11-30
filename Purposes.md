@@ -1,37 +1,31 @@
-# Lenia DAO
-*Open up the possibilities!*
+# Lenia DAO purpose
+*Opening up the possibilities!*
 
 ---
 
 **!!! This document is still a draft and is subject to change !!!**
 
-## Document goals
-Now that the tooling is set and opensource we can focus on redefining the whole purpose of the project clearly and concisely.
-
-- This work should help us achieve the following sub-goals:
-- Define a bold vision with a constitution (I really like how ENS manage their DAO)
-- Bootstrap a growing and strong ecosystem fostering the vision
-- Work closely with the community, engage with it and make as many evangelists as possible from it
-- Create hype around the project
-
-The result of this work will be a blog post to start the V2 roadmap.
+**If you have feedback about it, please raise your voice and come discuss in our [discord](https://discord.gg/4TFNnCkJta)**
 
 ---
 
 ## Vision
-*A mental picture of what we want to accomplish or achieve*
 
 - Provide a new economically viable way of doing open research in ML
 
 **Why though?**
 
-AI can’t happen behind closed doors, in the wrong hands, it is a tool with the power to enslave the people with no way to break out. In good hands, it is a tool that could open the frontier of knowledge on every subject and give us tremendous engineering capabilities.
-We don’t trust that any centralized authority could ensure that such technology is well handled, that’s why we want to try to create a decentralized and transparent organization from the ground up to push research forward.
+AI research has never seen such an influx of capital than those past few years so why try to find a new way to fund those research?
+
+Even though most of AI research is published transparently on platforms such as Arxiv, the community has been fighting for years to ensure reproducibility and transparency, being perfectly aware that AI research's own such tremendous potentials that doing it behind closed doors is not an option. Especially if one wants to democratize its use while avoiding algorithms that discriminate.
+
+The latest big push forward on that front was OpenAI or so they claimed, but AI research requires a lot of money and they had to go back behind closed doors to access enough computing power and still be able to reward their investors. Hopefully, the field still contains startups like Huggingface which are pushing the envelope forward but still, they will have to fight their investor pressure one day.
+
+Using current web3/Defi tools, we believe new incentives can be built to foster a decentralized and transparent research community from the ground up. We also see ourselves orthogonal to startups and companies in general and we will actively seek partnership with them.
 
 ## Mission
-*A general statement of how the vision will be achieved.*
 
-**Become the first decentralized, autonomous, and transparent ML (Machine Learning) Research Lab**
+- Become the first decentralized, autonomous, and transparent ML (Machine Learning) Research Lab
 
 ### Core Values
 - We believe that research should not be controlled by a corporate/state entity but on the contrary, be openly transparent by also properly compensating researchers for their work.
