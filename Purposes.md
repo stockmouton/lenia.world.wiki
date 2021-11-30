@@ -3,7 +3,7 @@
 
 ---
 
-**This document is still a draft and is subject to change**
+**This document is still a draft and is subject to change, any new good ideas might shake it substantially!**
 
 **If you are interested, please raise your voice and come discuss this document in our [discord](https://discord.gg/4TFNnCkJta)**
 
