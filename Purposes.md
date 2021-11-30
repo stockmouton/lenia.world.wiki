@@ -3,9 +3,9 @@
 
 ---
 
-**!!! This document is still a draft and is subject to change !!!**
+**This document is still a draft and is subject to change**
 
-**If you have feedback about it, please raise your voice and come discuss in our [discord](https://discord.gg/4TFNnCkJta)**
+**If you are interested, please raise your voice and come discuss this document in our [discord](https://discord.gg/4TFNnCkJta)**
 
 ---
 
@@ -17,31 +17,31 @@
 
 AI research has never seen such an influx of capital than those past few years so why try to find a new way to fund those research?
 
-Even though most of AI research is published transparently on platforms such as Arxiv, the community has been fighting for years to ensure reproducibility and transparency, being perfectly aware that AI research's own such tremendous potentials that doing it behind closed doors is not an option. Especially if one wants to democratize its use while avoiding algorithms that discriminate.
+Even though most AI research is published transparently on platforms such as Arxiv, the community has been fighting for years to ensure reproducibility and transparency, being perfectly aware that AI research's own such tremendous potentials that doing it behind closed doors is not an option. Especially if one wants to democratize its use while keeping ethics in check.
 
-The latest big push forward on that front was OpenAI or so they claimed, but AI research requires a lot of money and they had to go back behind closed doors to access enough computing power and still be able to reward their investors. Hopefully, the field still contains startups like Huggingface which are pushing the envelope forward but still, they will have to fight their investor pressure one day.
+OpenAI was among the first to embrace this vision while seeing that the first bottleneck of AI research was engineering. Maybe they came too early but their need for funding across the board (salaries, computing power, etc.) attracted investors and my guess is that the trap has closed on them: they had to go back on a business model behind closed doors. This is the price of speed.
 
-Using current web3/Defi tools, we believe new incentives can be built to foster a decentralized and transparent research community from the ground up. We also see ourselves orthogonal to startups and companies in general and we will actively seek partnership with them.
+Hopefully, the field still contains startups like Huggingface which are pushing the envelope forward. Trying to be as transparent as possible while solving the engineering bottleneck and having investors at the same time. And yet, the same risk lies upon them. How long their business model will be sustainable before having to bend to economic necessities and start closing their doors too in the name of competitiveness?
+
+Using current web3/Defi tools, we believe new incentives can be built to foster a decentralized and transparent research community from the ground up. By providing a sustainable path towards a decentralized self-funding research lab. We also see ourselves orthogonal to companies in general, hopefully providing a missing piece to the ecosystem.
 
 ## Mission
 
 - Become the first decentralized, autonomous, and transparent ML (Machine Learning) Research Lab
 
 ### Core Values
-- We believe that research should not be controlled by a corporate/state entity but on the contrary, be openly transparent by also properly compensating researchers for their work.
-- We believe that a DAO being at the intersection of crypto and ML can give us enough collective power to solve some of the most important problems of our planet.
+- We believe that research should not be controlled by a corporate/state entity but on the contrary, be openly transparent.
+- We believe this ambition is aligned with the capacity to properly compensate researchers for their work.
+- We believe that a DAO being at the intersection of crypto and ML can give us enough collective power to help solve some of the most important problems of our planet.
 - We believe in radical transparency through a democratic process and open tooling.
-- We will proactively prevent research that we perceive to be unethical uses of AI.
+- We will proactively prevent research that we perceive to be unethical.
 
 ## Strategy
-*How we will use our mission to achieve our vision*
-
 - Fund open research initiatives with an ulterior economic incentive allowed by blockchain technology
-- Reward the Lenia DAO members for their economical support and concrete involvement  in order to foster a strong community around us
+- Reward the Lenia DAO members for their economical support and concrete involvement in order to foster a strong community around us
 - Develop the Lenia brand to raise awareness about the project
 
 ## Goals
-*Milestone(s) in the process of implementing a strategy*
 
 ### Strategy #1: Fund open research initiatives
 - Bootstrap a ML creators community that can produce visual/audio collections which can then be sold as NFTs.
