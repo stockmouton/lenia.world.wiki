@@ -21,7 +21,7 @@ Even though most AI research is published transparently on platforms such as Arx
 
 OpenAI was among the first to embrace this vision while seeing that the first bottleneck of AI research was engineering. Maybe they came too early but their need for funding across the board (salaries, computing power, etc.) attracted investors and my guess is that the trap has closed on them: they had to go back on a business model behind closed doors. This is the price of speed.
 
-Hopefully, the field still contains startups like Huggingface, who are pushing the envelope forward! Trying to be as transparent as possible while solving the engineering bottleneck and having investors at the same time. But the same risk lies upon them. How long will their business model be sustainable before having to bend to economic necessities and start closing their doors too in the name of competitiveness? 
+Hopefully, the field still contains startups that are pushing the envelope forward! Trying to be as transparent as possible while solving the engineering bottleneck and having investors at the same time. But the same risk lies upon them. How long will their business model be sustainable before having to bend to economic necessities and start closing their doors too in the name of competitiveness? 
 
 My hope is that they succeed, but can we create a research organization that does not suffer those risks?
 
